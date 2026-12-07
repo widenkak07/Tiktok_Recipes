@@ -16,7 +16,6 @@ A lightweight Android app built quickly for personal convenience (a pet project)
 
 * **Language:** Kotlin
 * **Platform:** Android
-* *(Fill in as needed: e.g., Jetpack Compose / XML, Room / DataStore / local JSON, Retrofit / Ktor / WebView / scraping)*
 
 ## How It Works
 
